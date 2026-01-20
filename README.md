@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m working on Arduino Board and Robotics Programming.
+working on robotics......
 
 
 ## 🌐 Socials:
